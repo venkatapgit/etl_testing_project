@@ -1,0 +1,3 @@
+This repository contains a ETL/Data Pipeline testing framework built using Pytest. It demonstrates how to structure testing for data pipelines using a layered approach that includes unit tests for transformation logic, integration tests for connectivity checks, and audit tests for data validation and reconciliation.
+
+The project shows how to organize test code in a modular way using reusable validator modules, shared fixtures through conftest.py, parametrized tests, fixture scopes, and test configuration using pytest.ini. It also includes examples of skipping tests, expected failures, and different fixture scopes to better understand Pytest behavior.
