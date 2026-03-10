@@ -20,3 +20,4 @@ def base_number():
 @pytest.fixture
 def doubled_number(base_number):
     return base_number * 2
+#fixtures are to save the reused codes
